@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Teetan TV UHD",
+    "price": 6900,
+    "stock": 15,
+    "stock_text": "15 in stock",
+    "category": "Smart TV 43\"",
+    "location_count": 2,
+    "location_text": "2 locations",
+    "badge_status": "Available",
+    "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9S564RoiU8guWIJXdQXeID-aPB7AHQ3M0Isxo5xxBPmUyE2zz"
+  },
+  {
+    "id": "2",
+    "name": "Teetan TV QLED",
+    "price": 16000,
+    "stock": 8,
+    "stock_text": "8 in stock",
+    "category": "QLED TV 55\"",
+    "location_count": 3,
+    "location_text": "3 locations",
+    "badge_status": "Available",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ27aTF33hHOZHSl5181X6K9oMvWJtVXGI0hcE5TfhMJi534PSw"
+  },
+  {
+    "id": "3",
+    "name": "Teetan TV OLED",
+    "price": 38900,
+    "stock": 4,
+    "stock_text": "Only 4 left",
+    "category": "OLED TV 65\"",
+    "location_count": 1,
+    "location_text": "1 location",
+    "badge_status": "Low Stock",
+    "image_url": "https://images.crutchfieldonline.com/ImageHandler/trim/869/652/products/2025/14/305/g30598Q990F-o_other0.jpg"
+  }
+]
